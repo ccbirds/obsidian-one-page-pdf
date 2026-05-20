@@ -73,7 +73,7 @@ export default class ContinuousPDFPlugin extends Plugin {
                     : await this.app.vault.read(file);
 
             const container = document.createElement('div');
-            container.className = 'continuous-pdf-export-container';
+            container.className = 'continuous-pdf-export-container markdown-reading-view markdown-preview-view';
             container.style.position = 'absolute';
             container.style.left = '-9999px';
             container.style.top = '0';
