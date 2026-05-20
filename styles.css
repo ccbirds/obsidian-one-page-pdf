@@ -1,0 +1,126 @@
+/*
+ * PDF export styles - loaded into the export container.
+ * Keep selectors scoped to .continuous-pdf-export-container.
+ */
+
+.continuous-pdf-export-container {
+  font-family: var(--font-text, -apple-system, "Segoe UI", Roboto, sans-serif);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text-normal, #222);
+  background: var(--background-primary, #fff);
+  padding: 40px;
+}
+
+.continuous-pdf-export-container h1,
+.continuous-pdf-export-container h2,
+.continuous-pdf-export-container h3,
+.continuous-pdf-export-container h4,
+.continuous-pdf-export-container h5,
+.continuous-pdf-export-container h6 {
+  margin-top: 1.2em;
+  margin-bottom: 0.6em;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.continuous-pdf-export-container h1 { font-size: 2em; }
+.continuous-pdf-export-container h2 { font-size: 1.5em; }
+.continuous-pdf-export-container h3 { font-size: 1.3em; }
+
+.continuous-pdf-export-container p {
+  margin: 0.5em 0;
+}
+
+.continuous-pdf-export-container pre {
+  background: var(--background-secondary, #f4f4f4);
+  border-radius: 4px;
+  padding: 12px 16px;
+  overflow-x: auto;
+  font-size: 0.9em;
+  line-height: 1.5;
+}
+
+.continuous-pdf-export-container code {
+  font-family: var(--font-monospace, "SFMono-Regular", Consolas, monospace);
+  font-size: 0.9em;
+  background: var(--background-secondary, #f4f4f4);
+  border-radius: 3px;
+  padding: 2px 4px;
+}
+
+.continuous-pdf-export-container pre code {
+  background: none;
+  padding: 0;
+}
+
+.continuous-pdf-export-container blockquote {
+  border-left: 4px solid var(--text-accent, #7c3aed);
+  margin: 0.5em 0;
+  padding: 0.5em 1em;
+  background: var(--background-secondary, #f8f8f8);
+  border-radius: 0 4px 4px 0;
+}
+
+.continuous-pdf-export-container table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+}
+
+.continuous-pdf-export-container th,
+.continuous-pdf-export-container td {
+  border: 1px solid var(--table-border-color, #ddd);
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.continuous-pdf-export-container th {
+  background: var(--background-secondary, #f4f4f4);
+  font-weight: 600;
+}
+
+.continuous-pdf-export-container ul,
+.continuous-pdf-export-container ol {
+  padding-left: 1.5em;
+  margin: 0.5em 0;
+}
+
+.continuous-pdf-export-container li {
+  margin: 0.25em 0;
+}
+
+.continuous-pdf-export-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+.continuous-pdf-export-container hr {
+  border: none;
+  border-top: 1px solid var(--hr-color, #ddd);
+  margin: 1.5em 0;
+}
+
+.continuous-pdf-export-container a {
+  color: var(--link-color, #7c3aed);
+  text-decoration: none;
+}
+
+/* Callout support */
+.continuous-pdf-export-container .callout {
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin: 0.75em 0;
+  border-left: 4px solid;
+}
+
+.continuous-pdf-export-container .callout-title {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+/* Mermaid / diagrams */
+.continuous-pdf-export-container .mermaid,
+.continuous-pdf-export-container svg {
+  max-width: 100%;
+}

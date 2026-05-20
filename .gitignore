@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.js
+!esbuild.config.mjs
+!main.js
+!version-bump.mjs
+*.js.map
+.DS_Store
